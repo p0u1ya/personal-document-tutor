@@ -60,8 +60,6 @@ cp .env.example .env
 | --- | --- | --- |
 | `NVIDIA_API_KEY` | Yes | NVIDIA API key used by the chat and embedding models. |
 
-> **Security note:** `.env` is listed in `.gitignore`. Never commit real API keys to GitHub.
-
 ## Run the App
 
 ```bash
