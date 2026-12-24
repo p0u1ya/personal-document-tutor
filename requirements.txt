@@ -1,0 +1,11 @@
+streamlit>=1.37
+langchain>=1.0,<2.0
+langchain-classic>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langchain-nvidia-ai-endpoints>=1.0,<2.0
+langchain-community>=0.4,<1.0
+langchain-text-splitters>=1.0,<2.0
+faiss-cpu>=1.8
+pypdf>=4
+pandas>=2
+python-dotenv>=1
